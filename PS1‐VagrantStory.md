@@ -1,6 +1,6 @@
 <details>
 <summary>Blade slot 1 (?inv or chest?)</summary>
-
+``
 300603E8 0046 name of blade and description<br>
 300603EA 0044 weapon graphic<br>
 800603EB 0007 blade class -- (01 Dagger 02 Sword 03 2HSword 04 AxeMace 05 2HAxe 06 Staff 07 2HMace 08 Polearm 09 Bow) <br>
@@ -27,4 +27,5 @@
 30060403 0064<br>
 30060404 0064<br>
 30060405 0064<br>
+``
 </details>
