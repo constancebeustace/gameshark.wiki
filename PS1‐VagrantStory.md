@@ -14,7 +14,8 @@
 01 Blunt<br> 02 Edged<br> 03 Pierce</details>
 800603FC 0707<br>
 300603FE 0007 blade range<br>
-30060410 0005 Material Type<br>
+30060410 0005 Material Type <details><summary>codes</summary>
+01 Wood<br> 02 Leather<br> 03 Bronze<br> 04 Iron<br>05 Hagane<br>06 Silver<br>07 Damascus<br> </details>
 30060408 0064 begin affinities<br>
 30060409 0064<br>
 3006040A 0064<br>
