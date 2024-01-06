@@ -1,5 +1,6 @@
 <details><summary>misc</summary>
 chain timing always perfect -- 8011261C 0002<br>
+zero risk -- 3011FA60 0000<br>
 unlock all teleports locations<br>
 50002401 0000<br>
 300616EE 0001<br>
@@ -9,6 +10,15 @@ Infinite HP<br>
 Infinite MP<br>
 8011FA5C 03E7<br>
 8011FA5E 03E7<br>
+Max Strength<br>
+D011FA2E 8011<br>
+8011FA64 03E7<br>
+Max Intelligence<br>
+D011FA2E 8011<br>
+8011FA68 03E7<br>
+Max Agility<br>
+D011FA2E 8011<br>
+8011FA6 03E7<br>
 Complete Monster Encyclopaedia<br>
 50001602 0000<br>
 8005FF3C FFFF<br>
@@ -59,7 +69,7 @@ D00A7530 0060<br>
 </details>
 
 <details>
-<summary>Blade slot 1 (?inv or chest?) - Hagane HoL</summary>
+<summary>Blade inventory slot 1 - values are for Hagane HoL</summary>
 300603E8 0046 name of blade and description<br>
 300603EA 0044 weapon graphic<br>
 800603EB 0007 blade class <details><summary>codes</summary>
