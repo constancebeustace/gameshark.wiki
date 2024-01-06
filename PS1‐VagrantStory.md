@@ -10,7 +10,8 @@
 300603F5 0002 Int<br>
 300603F6 00F8 Agl<br>
 300603F7 0001 blade risk<br>
-300603F8 0001 blade attack type<br>
+300603F8 0001 blade attack type <details><summary>codes</summary>
+01 Blunt<br> 02 Edged<br> 03 Pierce<br>`</details>
 800603FC 0707<br>
 300603FE 0007 blade range<br>
 30060410 0005 Material Type<br>
