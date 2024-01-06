@@ -84,14 +84,14 @@ Drop everything<br>
 
 <details><summary>Weapon Usage/Experience</summary>
 Axe Mace 8005FEBC FFFF<br>
-Crossbow 8005FEC6 FFFF
-Dagger 8005FEB6 FFFF
-Great Axe 8005FEBE FFFF
-Great Sword 8005FEBA FFFF
-Heavy Mace 8005FEC2 FFFF
-Polearm 8005FEC4 FFFF
-Staff 8005FEC0 FFFF
-Sword 8005FEB8 FFFF
-Unarmed 8005FEB4 FFFF
+Crossbow 8005FEC6 FFFF<br>
+Dagger 8005FEB6 FFFF<br>
+Great Axe 8005FEBE FFFF<br>
+Great Sword 8005FEBA FFFF<br>
+Heavy Mace 8005FEC2 FFFF<br>
+Polearm 8005FEC4 FFFF<br>
+Staff 8005FEC0 FFFF<br>
+Sword 8005FEB8 FFFF<br>
+Unarmed 8005FEB4 FFFF<br>
 </details>
 
