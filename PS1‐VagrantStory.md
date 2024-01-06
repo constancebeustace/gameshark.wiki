@@ -30,3 +30,40 @@
 30060404 0064<br>
 30060405 0064<br>
 </details>
+
+<details><summary>drop codes</summary>
+Always Drop Weapons (beware the Nothing, it seems to disrupt inventory)<br>
+8006BB48 0000<br>
+8006BB4A 0000<br>
+
+Always Drop Shields(beware the Nothing, it seems to disrupt inventory)<br>
+8006BC28 0000<br>
+8006BC2A 0000<br>
+
+Armor is tough, because only two items drop from the five classes of armor<br>
+This will drop gloves (or nothing, avoid)<br>
+8006BD44 0000<br>
+8006BD46 0000<br>
+
+I THINK This code will drop body armor, IF a glove drops (I think, need to test more)<br>
+3006BD44 0000<br>
+8006BD46 0000<br>
+This at least doubles the amount of armor dropped when a glove drops
+
+TBD: accessories, legs
+
+Always Items, kinda(beware the Nothing, it seems to disrupt inventory)<br>
+8006BC28 0000<br>
+8006BC2A 0000<br>
+
+Drop everything<br>
+8006BB48 0000<br>
+8006BB4A 0000<br>
+8006BC28 0000<br>
+8006BC2A 0000<br>
+8006BCDC 0000<br>
+8006BCDE 0000<br>
+8006BD44 0000<br>
+8006BD46 0000<br>
+
+</details>
