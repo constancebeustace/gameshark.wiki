@@ -1,4 +1,5 @@
 <details><summary>misc</summary>
+Joker command -- D005E1C0 ????<br>
 chain timing always perfect -- 8011261C 0002<br>
 zero risk -- 3011FA60 0000<br>
 unlock all teleports locations<br>
