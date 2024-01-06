@@ -1,3 +1,11 @@
+<details><summary>perfect timing</summary>
+chain timing always good -- 8011261C 0002<br>
+unlock all teleports locations<br>
+50002401 0000<br>
+300616EE 0001<br>
+</details>
+
+
 <details>
 <summary>Blade slot 1 (?inv or chest?) - Hagane HoL</summary>
 300603E8 0046 name of blade and description<br>
