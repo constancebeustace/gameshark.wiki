@@ -1,5 +1,5 @@
 <details>
-<summary>Blade slot 1 (?inv or chest?)</summary>
+<summary>Blade slot 1 (?inv or chest?) - Hagane HoL</summary>
 300603E8 0046 name of blade and description<br>
 300603EA 0044 weapon graphic<br>
 800603EB 0007 blade class <details><summary>codes</summary>
