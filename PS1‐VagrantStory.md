@@ -70,6 +70,7 @@ D00A7530 0060<br>
 
 <details>
 <summary>Blade inventory slot 1 - values are for Hagane HoL</summary>
+...each blade slot is 0x2C / 44 bytes in side, 16 blade slots
 300603E8 0046 name of blade and description<br>
 300603EA 0044 weapon graphic<br>
 800603EB 0007 blade class <details><summary>codes</summary>
