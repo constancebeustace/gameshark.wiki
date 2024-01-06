@@ -1,9 +1,9 @@
 <details>
 <summary>Blade slot 1 (?inv or chest?)</summary>
-``
 300603E8 0046 name of blade and description<br>
 300603EA 0044 weapon graphic<br>
-800603EB 0007 blade class -- (01 Dagger 02 Sword 03 2HSword 04 AxeMace 05 2HAxe 06 Staff 07 2HMace 08 Polearm 09 Bow) <br>
+800603EB 0007 blade class
+<details><summary>codes</summary>(01 Dagger 02 Sword 03 2HSword 04 AxeMace 05 2HAxe 06 Staff 07 2HMace 08 Polearm 09 Bow)</details> <br>
 800603EC 3A98 DP (150, 3A98==15000)<br>
 800603EE 003C PP (60, 3C==60)<br>
 300603F4 0024 Strength<br>
@@ -27,5 +27,4 @@
 30060403 0064<br>
 30060404 0064<br>
 30060405 0064<br>
-``
 </details>
