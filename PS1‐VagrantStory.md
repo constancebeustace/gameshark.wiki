@@ -1,10 +1,15 @@
-<details><summary>perfect timing</summary>
-chain timing always good -- 8011261C 0002<br>
+<details><summary>misc</summary>
+chain timing always perfect -- 8011261C 0002<br>
 unlock all teleports locations<br>
 50002401 0000<br>
 300616EE 0001<br>
+Infinite HP<br>
+8011FA5A 03E7<br>
+8011FA58 03E7<br>
+Infinite MP<br>
+8011FA5C 03E7<br>
+8011FA5E 03E7<br>
 </details>
-
 
 <details>
 <summary>Blade slot 1 (?inv or chest?) - Hagane HoL</summary>
@@ -75,3 +80,18 @@ Drop everything<br>
 8006BD46 0000<br>
 
 </details>
+
+
+<details><summary>Weapon Usage/Experience</summary>
+Axe Mace 8005FEBC FFFF<br>
+Crossbow 8005FEC6 FFFF
+Dagger 8005FEB6 FFFF
+Great Axe 8005FEBE FFFF
+Great Sword 8005FEBA FFFF
+Heavy Mace 8005FEC2 FFFF
+Polearm 8005FEC4 FFFF
+Staff 8005FEC0 FFFF
+Sword 8005FEB8 FFFF
+Unarmed 8005FEB4 FFFF
+</details>
+
