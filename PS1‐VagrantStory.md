@@ -1,4 +1,5 @@
-Blade slot 1 (?inv or chest?)
+<details>
+<summary>Blade slot 1 (?inv or chest?)</summary>
 
 300603E8 0046 name of blade and description<br>
 300603EA 0044 weapon graphic<br>
@@ -26,4 +27,4 @@ Blade slot 1 (?inv or chest?)
 30060403 0064<br>
 30060404 0064<br>
 30060405 0064<br>
-
+</details>
